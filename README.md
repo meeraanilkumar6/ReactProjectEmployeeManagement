@@ -1,0 +1,52 @@
+# Employee Management System (React)
+
+A simple Employee Management application built with React and Vite. This was my first React project, created to learn React fundamentals.
+
+## Features
+
+- Add new employees using a form
+- View the list of employees
+- Filter employees
+
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML
+- CSS
+
+## Project Structure
+
+- src/App.jsx - Main application component
+- src/EmployeeForm.jsx - Form to add employees
+- src/EmployeeList.jsx - Display list of employees
+- src/EmployeeFilter.jsx - Filter employees
+
+## How to Run
+
+1. Clone the repository
+2. Go to the project folder: cd employee-manager
+3. Install dependencies: npm install
+4. Start the development server: npm run dev
+
+## Note
+
+This is a learning project created while studying React.
+
+## Author
+
+Meera Anilkumar
+
+### Next small improvements (optional)
+
+1. Add a short **description** to the repository (on the main repo page, click the gear icon next to “About”).
+2. Pin this repository on your GitHub profile so it appears at the top.
+
+You have done a good job. The README is now much better than before.
+
+Would you like to:
+- Add a repository description, or
+- Move to the next step (making another project public or creating a new one)?
+
+Just tell me.
